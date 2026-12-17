@@ -10,7 +10,7 @@
 
 完整机型为 vivo X200 Pro / V2405A / PD2405M / MT6991，采集时为 Android 15 / OriginOS 5，构建 `PD2405B_A_15.0.27.0.W10.V000L1`，B 槽内核 `6.6.57-android15-8-ge9c3d7352454-abogki428077543-4k`。这些细节限定本文范围，不构成同系列其他设备的适配声明。
 
-GitHub 档案与机器可读证据：[Maximora-byte/vivo-x200-pro-root-notes](https://github.com/Maximora-byte/vivo-x200-pro-root-notes)。这是一份包含失败记录的实录，没有自动刷写或自动提权入口。
+GitHub 档案与机器可读证据：[matchallcode/vivo-x200-pro-root-notes](https://github.com/matchallcode/vivo-x200-pro-root-notes)。这是一份包含失败记录的实录，没有自动刷写或自动提权入口。
 
 ## 1. 时间线与证据层级
 
